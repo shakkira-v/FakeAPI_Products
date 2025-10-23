@@ -6,13 +6,99 @@
     <title>Document</title>
     <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
     <link rel="stylesheet" href="styleFake.css">
-
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.1/font/bootstrap-icons.css" rel="stylesheet">
 </head>
 <body>
-    <h1>CART DETAILS</h1>
-    <div id="cartProduct" style="margin: auto;width: 90%;border:2px solid red;">
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top py-3">
+    <div class="container-fluid">
+
+      <!-- Logo -->
+      <a class="navbar-brand fw-bold text-primary fs-4" href="./deal.html">ShopEase</a>
+
+      <!-- Toggler -->
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav"
+        aria-controls="navbarNav" aria-expanded="false" aria-label="Toggle navigation">
+        <span class="navbar-toggler-icon"></span>
+      </button>
+
+      <!-- Nav Items + Search + Icons -->
+      <div class="collapse navbar-collapse" id="navbarNav">
+        <!-- Left side menu -->
+        <ul class="navbar-nav me-auto mb-2 mb-lg-0">
+          <li class="nav-item"><a class="nav-link active" href="./fetchFake.html">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="./deal.html">Deals</a></li>
+          <li class="nav-item"><a class="nav-link" href="./contact.html">Contact</a></li>
+        </ul>
+
+        <!-- Search Bar -->
+        
+
+        <!-- Icons -->
+        <div class="d-flex">
+          <a href="./login.html" class="btn btn-outline-primary me-2"><i class="bi bi-person"></i></a>
+          <a href="./cartFetch.html" class="btn btn-primary"><i class="bi bi-cart3"></i></a>
+        </div>
+      </div>
+    </div>
+  </nav>
+
+  <!-- Page Content -->
+  <div class="container mt-5">
+    <h1 style="font-size: 3rem;color: blue;font-family: Georgia, 'Times New Roman', Times, serif;font-weight: bold;">ShopEase</h1>
+    <p style="font-size: 2rem;color: rgb(3, 3, 34);font-family: Georgia, 'Times New Roman', Times, serif;">Your one-stop e-commerce store! </p>
+  </div>
+    <h1>CART DETAILS   🛒</h1>
+    <div id="cart-card" style="display: flex;">
+    <div id="cartProduct" style="margin: auto;width: 90%;display: grid;grid-template-columns: 1fr 1fr 1fr;gap:20px;border-radius: 3%;">
      
     </div>
+    <div class="card" id="sideCart"style="background-color: rgb(247, 250, 248);width:500px;height: 400px;text-align: left;"><br>
+      <h4 style="color: rgb(5, 52, 52);">CART DETAILS  🛒</h4><br>
+      <table >
+      <tr><div id="count" style="font-size:18px;padding:4px;border: 2px;font-weight: bold;"></div></tr>
+      <tr><div id="Subtotal" style="font-size:18px;padding:4px;border: 2px;font-weight: bold;"></div></tr>
+      <tr><div style="font-size:18px;padding:4px;border: 2px;">Delivery charge:   ₹50</div></tr>
+      <tr><div style="font-size:18px;padding:4px;border: 2px;">Grand Total =  price+Delivery Charge(₹50)</div></tr>
+      <tr><div id="Gtotal"  style="font-size:20px;padding:4px;border: 2px;font-weight: bold ;"> </div></tr>
+      <button
+            onclick="clearCart()"
+            class="btn btn-danger w-100 mt-3"
+          >
+            Clear All
+      </button>
+      </table>
+    </div>
+    </div>
+      <footer class="bg-light text-dark mt-4">
+  <div class="container py-4">
+    <div class="row text-center text-md-start">
+      
+      <div class="col-md-4 mb-3">
+        <h5>Shop Easy</h5>
+        <p>Your one-stop shop for amazing products.</p>
+      </div>
+      
+      <div class="col-md-4 mb-3">
+        <h5>Quick Links</h5>
+        <ul class="list-unstyled">
+          <li><a href="#" class="text-dark text-decoration-none">Home</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Products</a></li>
+          <li><a href="#" class="text-dark text-decoration-none">Contact</a></li>
+        </ul>
+      </div>
+      
+      <div class="col-md-4 mb-3">
+        <h5>Contact Us</h5>
+        <p>Email: support@example.com</p>
+        <p>Phone:0000000000</p>
+      </div>
+      
+    </div>
+
+    <hr class="bg-dark">
+    <p class="text-center mb-0">&copy; 2025 ShopEasy. All rights reserved.</p>
+  </div>
+</footer>
     <script src="cartfetch.js"></script>
  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/js/bootstrap.bundle.min.js" integrity="sha384-FKyoEForCGlyvwx9Hj09JcYn3nv7wiPVlz7YYwJrWVcXK/BmnVDxM+D2scQbITxI" crossorigin="anonymous"></script>  
      
